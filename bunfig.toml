@@ -1,0 +1,4 @@
+[install]
+# 仓库根不放依赖（保证 `bun install -g .` 离线可装），dev 工具放 workspace 包；
+# 用 hoisted 布局统一提升到根 node_modules，保证 bun run typecheck / bun test 的解析稳定。
+linker = "hoisted"

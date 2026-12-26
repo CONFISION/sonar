@@ -1,0 +1,12 @@
+{
+  "name": "@sonar/ai",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "声呐模型协议与 provider 层",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "exports": {
+    ".": "./src/index.ts"
+  }
+}

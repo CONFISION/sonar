@@ -1,0 +1,46 @@
+// 来源：fork 自 oh-my-pi（MIT，见 packages/tui/LICENSE 与 NOTICE.md）的终端 UI 包；声呐改造见 NOTICE.md。
+/** Registers every built-in painter. */
+import "./layout";
+import "./badge";
+import "./icon";
+import "./kbd";
+import "./kv";
+import "./list";
+import "./table";
+import "./tree";
+import "./json";
+import "./progress";
+import "./meter";
+import "./rate";
+import "./elapsed";
+import "./spinner";
+import "./shimmer";
+import "./md";
+import "./ansi";
+import "./seg";
+import "./status";
+import "./editor";
+import "./input";
+// Field kinds come with their input behaviour (the terminal edits them natively).
+import "../widgets/editor";
+import "../widgets/input";
+import "./tabs";
+import "./prefs";
+import "./picker";
+import "../widgets/picker";
+import "./button";
+import "./buttons";
+import "./menu";
+import "./overlay";
+import "./toast";
+import "./checklist";
+import "./diff";
+import "./agent";
+import "./doc";
+import "./code";
+import "./card";
+import "./section";
+import "./tool";
+import "./image";
+import "./chart";
+import "./web";

@@ -1,0 +1,27 @@
+{
+  "name": "sonar",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "声呐（sonar）— 自主可控的 coding harness",
+  "bin": {
+    "sonar": "./packages/cli/src/main.ts"
+  },
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "test": "bun test",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "sonar": "bun packages/cli/src/main.ts",
+    "build": "bun scripts/build-dist.ts",
+    "compile": "bun scripts/build-dist.ts --compile",
+    "smoke:install": "bun scripts/install-smoke.ts",
+    "dod:check": "bash scripts/dod-check.sh"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/CONFISION/sonar.git"
+  }
+}
